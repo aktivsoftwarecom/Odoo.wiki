@@ -60,4 +60,7 @@ Number Snippet has been added to the website module to let you showcase your USP
 
 Product List Item Snippet lets you list the products easily on your website.
 
-Odoo 14 and its features will only help you grow faster while being as productive as ever. In case if you want to upgrade to Odoo 14, you are just a tap away from getting a free consultation from certified consultants and developers
+Odoo 14 and its features will only help you grow faster while being as productive as ever. In case if you want to upgrade to Odoo 14, you are just a tap away from getting a free consultation from certified consultants and developers.
+
+Note- This blog is originally published here: 
+https://www.aktivsoftware.com/nine-reasons-to-upgrade-to-odoo-14/
