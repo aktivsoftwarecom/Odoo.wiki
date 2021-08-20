@@ -48,3 +48,5 @@ For e.g., When an order is placed on e-commerce site, the data is scanned for a 
 It’s high time that we stop asking, “Why should I integrate my e-commerce store with ERP system?” and start grabbing the benefits from ERP-E-commerce integration. Delaying it will make it harder and expensive for your business in the future. Not forgetting the fact that it stills your growth.
 
 We at Aktiv Software provide customized solutions for ERP as well as E-commerce. [contact us](https://www.aktivsoftware.com/contact-us/) now for a free consultation and discover how will ERP system fulfill your business requirements.
+
+Note- This blog was originally published here:https://www.aktivsoftware.com/erp-e-commerce-integration-the-perfect-match-for-your-business/
