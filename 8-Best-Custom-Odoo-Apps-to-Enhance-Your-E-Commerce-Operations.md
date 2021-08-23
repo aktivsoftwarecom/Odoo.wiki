@@ -53,7 +53,7 @@ All the features could be easily managed with a report having QR code which cont
 
 **## Effective Order Management**
 
-### **## 4. Stock Per Each Location:**
+### ### **## 4. Stock Per Each Location:**
 
 A practical forecast of product stock is one of the basic yet imperative features for any eCommerce store. This module allows the store owners to manage the number of incoming/outgoing products in the inventory. You can avail the following details about product stock:
 
