@@ -95,3 +95,5 @@ As you face operational hurdles in the changing commerce landscape, our custom O
 We have been actively contributing to the [Odoo community](https://www.odoo.com/profile/user/794685), and have developed over 80+ custom Odoo apps to date.
 
 In case if you find any query related to any of the Odoo Apps, [contact our consultants](https://www.aktivsoftware.com/contact-us/).
+
+Note: This blog was originally published here: https://www.aktivsoftware.com/custom-odoo-apps-to-streamline-your-e-commerce-operations/
