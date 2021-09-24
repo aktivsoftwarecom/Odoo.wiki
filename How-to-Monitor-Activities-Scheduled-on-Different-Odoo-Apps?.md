@@ -27,18 +27,25 @@ Kindly leave us a request mail to get this custom Odoo App in other versions apa
 
 Main Dashboard Screen:
 
-https://www.aktivsoftware.com/wp-content/uploads/2020/09/s1-768x454.png
+![](https://www.aktivsoftware.com/wp-content/uploads/2020/09/s1-768x454.png)
 
 List View of Activities:
 
-Schedule Activity Odoo
+![](https://www.aktivsoftware.com/wp-content/uploads/2020/09/s2-768x368.png)
+
 Kanban View of Activities:
 
-Schedule Activity Odoo
+![kanban-view-of-activities](https://www.aktivsoftware.com/wp-content/uploads/2020/09/s3-768x341.png)
+
+
 Pivot View of Activities:
 
-Schedule Activity Odoo
+![pivot-view-of-activities](https://www.aktivsoftware.com/wp-content/uploads/2020/09/s4-768x337.png)
+
 Calendar View of Activities:
 
-Schedule Activity Odoo
-If you want to request new features or have any queries regarding existing ones, don’t hesitate to contact us.
+![calendar-view-of-activities](https://www.aktivsoftware.com/wp-content/uploads/2020/09/s5-768x368.png)
+
+If you want to request new features or have any queries regarding existing ones, don’t hesitate to [https://www.aktivsoftware.com/contact-us/](contact-us).
+
+Note- Check the original version of the article here: https://www.aktivsoftware.com/how-to-monitor-activities-scheduled-on-different-odoo-apps/
