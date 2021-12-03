@@ -1,0 +1,1 @@
+Check the detail about this information : [What will be the future of Odoo?](https://www.quora.com/What-will-be-the-future-of-Odoo/answer/Aktiv-Software-2)
