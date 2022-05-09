@@ -28,6 +28,7 @@ Moreover, if Odoo doesn’t support a particular payment gateway, you can always
 Odoo has a variety of inventory, sales, CRM, and accounting features; intuitive reporting features are an important consideration as you choose between Odoo Vs. Magento E-Commerce platform.
 
 **### Adobe Commerce (Magento):**
+
 Undeniably Magento, which is now Adobe Commerce, is one of the reliable and dominating eCommerce platforms present in the market.
 
 Unlike Odoo, it is comprehensive and customizable according to specific business requirements. Most businesses choose Magento due to their urge to deliver a rich shopping experience for customers.
